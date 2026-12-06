@@ -1,5 +1,5 @@
 wagons = int(input())
-train = []
+train = [0 for i in range(wagons)]
 
 while True:
     command = input().split()
